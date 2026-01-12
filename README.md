@@ -1,4 +1,4 @@
-# Latent Differential Operator for PDEs
+# Universal Latent Differential Operator PDEs
 
 Official implementation of:
 
